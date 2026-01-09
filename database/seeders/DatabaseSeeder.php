@@ -13,6 +13,18 @@ class DatabaseSeeder extends Seeder
      */
     public function run()
     {
-        // \App\Models\User::factory(10)->create();
+        
+        $this->call([
+            NombreAmbientesTableSeeder::class,
+            PeriodosTableSeeder::class,
+            UsuariosTableSeeder::class,
+            MateriasTableSeeder::class,
+            DocentesMateriasTableSeeder::class,
+            MotivosTableSeeder::class,
+            TipoAmbientesTableSeeder::class,
+            AnunciosTableSeeder::class,
+            ReglasTableSeeder::class,
+            // Agrega aquí cualquier otra clase seeder que hayas creado
+        ]);
     }
 }

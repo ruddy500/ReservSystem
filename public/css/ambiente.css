@@ -1,0 +1,306 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700&display=swap');
+/* Puedes utilizar las clases de Bootstrap para el contenedor */
+.container {
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+/* Ajustamos el ancho de la card para ser responsivo */
+.card {
+    margin-top: 80px;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 800px;
+    width: 100%;
+}
+
+.vercard {
+    max-width: 1000px;
+}
+
+.details-card{
+    margin-top: 30px;
+    max-width: 900px;
+}
+.card-header {
+    background-color: #2B4C6F;
+    color: white;
+    border-color: #2B4C6F;
+    border-width: 10px;
+    border-style: solid;
+    font-size: 1.2rem;
+}
+
+.details-header{
+    background-color: #D9D9D9;
+    color: rgb(0, 0, 0);
+    border-color: #D9D9D9;
+    border-width: 3px;
+    border-style: solid;
+    font-size: 1rem;
+}
+
+.bg-custom {
+    background-color: #D9D9D9;
+    /* Color de fondo personalizado */
+}
+
+.bg-content {
+    background-color: #ffffff;
+    /* Color de fondo personalizado */
+}
+
+
+.bg-custom-lista {
+    background-color: #2B4C6F;
+    /* Color de fondo personalizado */
+    color: white;
+}
+
+.bg-custom-lista-ambientes-plomo {
+    background-color: rgba(189, 189, 189, 1);
+    color: white;
+}
+
+.bg-custom-lista-ambientes-blanco {
+    background-color: white;
+    color: white;
+}
+
+.bg-custom-lista-fila-plomo {
+    background-color: rgba(189, 189, 189, 1);
+    color: white;
+}
+
+.bg-custom-lista-fila-blanco {
+    background-color: white;
+    color: white;
+}
+
+.text-white {
+    color: white !important; /* Color del texto en blanco */
+}
+
+.margin{
+    margin-top: 30px;
+}
+
+.btn-custom {
+    background-color: #2B4C6F;
+    color: white;
+    font-size: 1rem;
+    border-color: #2B4C6F;
+}
+
+.horario-footer {
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+.btn-custom:hover {
+    background-color: #214169;
+    /* Cambiar el color de fondo del botón al pasar el ratón */
+    color: white;
+    /* Mantener el color del texto blanco */
+}
+
+.btn-aceptar {
+    background-color: #28A745;
+    color: white;
+    border-color: #28A745;
+    font-size: 1rem;
+    margin-left: 10px; /* Espacio entre los botones */
+}
+
+.btn-aceptar:hover {
+    background-color: #28A745;
+    color: white;
+}
+.btn-cancelar {
+    background-color: #D30C1F;
+    color: white;
+    font-size: 1rem;
+    margin-left: 10px; /* Espacio entre los botones */
+}
+
+.btn-cancelar:hover {
+    background-color: #D30C1F;
+    color: white;
+}
+
+.btn-horario {
+    background-color: #2B4C6F;
+    color: white;
+    font-size: 1rem;
+    border-color: #2B4C6F;
+    margin-top: 30px
+}
+
+.btn-horario:hover {
+    background-color: #214169;
+    /* Cambiar el color de fondo del botón al pasar el ratón */
+    color: white;
+    /* Mantener el color del texto blanco */
+}
+
+.h4{
+    font-size: 1rem;
+    color: rgba(0, 0, 0, 0.59);
+    font-weight: normal;
+}
+
+.h3{
+    font-size: 1.2rem;
+    color: rgba(0, 0, 0, 0.59);
+    font-weight: normal;
+}
+
+.form-control {
+    font-size: 1rem;
+}
+.modal-backdrop {
+    background-color: rgba(0, 0, 0, 0.5); /* Color del fondo oscuro */
+}
+
+#horario-tabla th {
+    background-color: #b0b0b0; /* Color de fondo de encabezado 909090 */
+}
+
+#horario-tabla th, #horario-tabla td {
+    border-color:#b0b0b0 ; /* Color de borde 909090 */
+}
+#horario-tabla tbody {
+    background-color: #FFFFFF; /* Color de fondo del tbody en blanco */
+}
+
+.circle, .circle2, .circle3, .circle5{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 10px; /* Espacio entre los círculos */
+}
+
+.circle {
+    background-color: #6C757D; /* Color gris */
+}
+
+.circle2 {
+    background-color: #3F8EE2; /* Color celeste */
+}
+
+.circle3 {
+    background-color: #28AF06; /* Color verde */
+}
+
+.circle4{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #28AF06; /* Color verde */
+}
+
+.circle5{
+    background-color: #E61212 ; /* Color rojo*/
+}
+.select-container {
+    display: flex; /* Utiliza flexbox para alinear los elementos */
+}
+  
+.select-container select {
+    margin-right: 10px; /* Espacio entre los select */
+}
+.custom-select .form-control{
+   height: 2.3rem;
+}
+.custom-select .btn{
+    height: 2.3rem;
+}
+.custom-select .btn:focus {
+    border-color: #86b7fe; /* Color celeste */
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25); /* Sombra celeste */
+}
+.bs-deselect-all {
+    display: none;
+}
+.bs-select-all{
+    font-size: 1rem;
+}
+.bs-select-all .form-control{
+    font-size: 1rem;
+}
+/* Establecer el tamaño del campo de opciones */
+.bootstrap-select .dropdown-menu {
+    max-height: 10rem; /* Altura máxima del menú desplegable */
+    overflow-y: auto; /* Habilitar el desplazamiento vertical si el contenido excede la altura máxima */
+}
+
+/* Ajustar el tamaño del menú desplegable al tamaño del campo de selección */
+.bootstrap-select.show > .dropdown-menu {
+    top: calc(100% + 5px); /* Posición del menú desplegable */
+    width: 100%; /* Ancho del menú desplegable */
+    max-width: 100%; /* Ancho máximo del menú desplegable */
+    left: 0; /* Posición del menú desplegable */
+    border-radius: 1; /* Eliminar el borde redondeado */
+}
+.table_encabezado_color{
+    background-color: #214169;
+}
+
+.table_encabezado_color td{
+    background-color: #214169;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+/*CSS DE LOS BOTONES DE RESERVA*/
+.custom-btn {
+    background-color: #214169;
+    border-color: #214169;
+}
+
+.custom-btn:hover,
+.custom-btn:focus,
+.custom-btn:active {
+    background-color: #214169;
+    border-color: #214169;
+}
+
+.divider {
+    margin: 0 1px; /* Espaciado entre los botones*/
+}
+
+/*HASTA AQUI*/
+
+#datepick {
+    width: 200px;
+    margin-left: 40%;
+    margin-top: 2%;
+}
+
+.input-group-addon:after {
+    content: '\f073';
+    font-family: 'Font Awesome 5 Free';
+    width: 30px; 
+    height: 37.6px;
+    display: inline-block;
+    vertical-align: middle;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border-radius: 5px;   
+    border: 1px solid rgb(223, 222, 222);
+}
+
+@media (max-width: 768px) {
+    .bootstrap-select .dropdown-menu {
+        max-width: calc(100% - 32px); /* Ancho máximo del menú desplegable en pantallas pequeñas */
+    }
+}
